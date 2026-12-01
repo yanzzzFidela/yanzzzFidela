@@ -23,9 +23,9 @@
 
 <div align="center">
 
-<img src="assets/logo-budi-luhur.png" height="90" alt="Universitas Budi Luhur">
+<img src="logo-budi-luhur.png" height="90" alt="Universitas Budi Luhur">
 &nbsp;&nbsp;&nbsp;&nbsp;
-<img src="assets/logo-fti.png" height="90" alt="Fakultas Teknologi Informasi">
+<img src="logo-fti.png" height="90" alt="Fakultas Teknologi Informasi">
 
 **Mahasiswa Teknik Informatika · Fakultas Teknologi Informasi · Universitas Budi Luhur**
 
