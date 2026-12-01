@@ -8,7 +8,7 @@
 
 ## 🌴 About Me
 - 🎓 Mahasiswa Teknik Informatika, semester 1
-- 🔭 Sedang belajar: [sedang memahami Python, data analyst]
+- 🔭 Sedang belajar: [sedang memahami Python, data analyst, cyber security]
 - 🎯 Target: [Cumlaude 3/5 tahun]
 - 📫 Kontak: [byantara1836@gmail.com]
 
