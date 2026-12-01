@@ -21,9 +21,15 @@
 ## 📊 GitHub Stats
 <div align="center">
 
-![stats](https://github-readme-stats.vercel.app/api?username=USERNAME&show_icons=true&hide_border=false&bg_color=0B0B1A&title_color=FF2E93&text_color=00E5FF&icon_color=FF8A00&border_color=7B2FF7)
-![langs](https://github-readme-stats.vercel.app/api/top-langs/?username=USERNAME&layout=compact&bg_color=0B0B1A&title_color=FF2E93&text_color=00E5FF&border_color=7B2FF7)
+<div align="center">
 
+<img src="assets/logo-budi-luhur.png" height="90" alt="Universitas Budi Luhur">
+&nbsp;&nbsp;&nbsp;&nbsp;
+<img src="assets/logo-fti.png" height="90" alt="Fakultas Teknologi Informasi">
+
+**Mahasiswa Teknik Informatika · Fakultas Teknologi Informasi · Universitas Budi Luhur**
+
+</div>
 </div>
 
 <div align="center">
